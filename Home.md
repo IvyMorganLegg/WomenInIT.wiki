@@ -4,11 +4,11 @@ Scroll down for a few screenshots!
 
 ![](https://github.com/IvyMorganLegg/WomenInIT/blob/master/images/womeninITScreenshop1.PNG)
 
-
+<br> 
 
 ![](https://github.com/IvyMorganLegg/WomenInIT/blob/master/images/womeninITScreenshop2.PNG)
 
-
+<br> 
 
 ![](https://github.com/IvyMorganLegg/WomenInIT/blob/master/images/womeninITScreenshop3.PNG)
 
